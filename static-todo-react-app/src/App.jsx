@@ -4,12 +4,14 @@ import ProfileCard from './components/ProfileCard'
 import Profiles from './components/ProfileContainer';
 
 function App() {
-  const cardName = Profiles[2].Name;
-  const cardAge = Profiles[2].Age;
-  const cardBio = Profiles[2].Bio;
+  // const cardName = Profiles.Name;
+  // const cardAge = Profiles.Age;
+  // const cardBio = Profiles.Bio;
 
   return (
-      <ProfileCard Name={cardName} Age={cardAge} Bio={cardBio}/>
+    <div>
+      {Profiles.map((profile) => <ProfileCard Name={profile.Name} Age={profile.Age} Bio={profile.Bio}/>)}
+    </div>
   ) 
 }
 
